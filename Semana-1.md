@@ -1,1 +1,16 @@
-# [Historias de Usuario de Arquitectura](historias-de-usuario)
+# Historias de Usuario de Arquitectura
+
+## Historitas de usuario SportApp
+
+| Id   | Nombre                                            | Resumen | Detalla | Revisa |
+|------|---------------------------------------------------|---------|---------|--------|
+| [HU01](HU01) | Utilizar servicios de la aplicación               |    Como usuario de SportApp, quiero que la aplicación esté disponible las 24 horas del día, los 7 días de la semana, para poder registrarme y acceder a los servicios en cualquier momento que lo necesite.    |  |  |
+| [HU02](HU02) | Utilizar app durante eventos y competencias       |    Como usuario de SportApp, durante eventos masivos como competencias o salidas deportivas, necesito que el sistema de registro pueda manejar hasta 1000 usuarios simultáneos sin experimentar caídas o demoras significativas, para poder registrarme sin presentar problemas    |  |  |
+| [HU03](HU03) | Recibir alertas y actualizaciones en tiempo real  |    Como usuario de SportApp, durante eventos masivos, espero recibir alertas en tiempo real sobre avisos importantes, como cambios en las condiciones del lugar donde realizo mi actividad deportiva, con hasta 100 usuarios simultáneos, para estar informado y recibir alertas en todo momento.    |  |  |
+| [HU04](HU04) | Monitorear salud                                  |    Como usuario de SportApp, deseo que el sistema de monitoreo de salud y objetivos deportivos esté disponible en todo momento y durante mis prácticas deportivas, permitiendo así un seguimiento preciso y en tiempo real de mi rendimiento, recuperación y salud en general.    |  |  |
+| [HU05](HU05) |                       |        |  |  |
+| [HU06](HU06) |    |        |  |  |
+| [HU07](HU07) |    |        |  |  |
+| [HU08](HU08) |    |        |  |  |
+| [HU09](HU09) |    |        |  |  |
+| [HU10](HU10) |    |        |  |  |
