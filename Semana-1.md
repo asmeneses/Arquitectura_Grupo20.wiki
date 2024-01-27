@@ -11,6 +11,6 @@
 | [HU05](HU05) |  Importar datos de aplicaciones externas                     |  Como aplicación externa, cuando envió datos sobre los entrenamientos del usuario dado que el sistema opera normalmente quiero compartir los entrenamientos para que puedan ser usados por SportApp. Esto debe suceder sin que se comparta la información del usuario a aplicaciones externas.      |  |  |
 | [HU06](HU06) |  Recibir parámetros de salud  |  Como deportista, cuando me encuentre realizando una actividad deportiva dado que el sistema opera normalmente quiero recibir información con mis parámetros de salud para vigilar mi estado des salud. Esto debe suceder de forma continua cada 5 segundos el 99.99% de las veces.       |  |  |
 | [HU07](HU07) |  Recibir información alimenticia  |  Como deportista, cuando me encuentre realizando una actividad deportiva dado que el sistema opera normalmente quiero recibir recordatorios de ingesta de líquido y comida para sentir que estoy siendo acompañado. Esto debe suceder de forma continua en el el 100% de las veces.      |  |  |
-| [HU08](HU08) |    |        |  |  |
+| [HU08](HU08) |  No suplantar información  |  Como deportista, cuando realizo  dado que una actividad deportiva dado que el sistema opera normalmente quiero que no se pueda suplantar mi identidad para obtener resultados reales. Esto debe suceder siempre que realice actividad deportiva.      |  |  |
 | [HU09](HU09) |    |        |  |  |
 | [HU10](HU10) |    |        |  |  |
