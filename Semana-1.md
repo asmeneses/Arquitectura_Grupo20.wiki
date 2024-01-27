@@ -8,7 +8,7 @@
 | [HU02](HU02) | Utilizar app durante eventos y competencias       |    Como usuario de SportApp, durante eventos masivos como competencias o salidas deportivas, necesito que el sistema de registro pueda manejar hasta 1000 usuarios simultáneos sin experimentar caídas o demoras significativas, para poder registrarme sin presentar problemas    |  |  |
 | [HU03](HU03) | Recibir alertas y actualizaciones en tiempo real  |    Como usuario de SportApp, durante eventos masivos, espero recibir alertas en tiempo real sobre avisos importantes, como cambios en las condiciones del lugar donde realizo mi actividad deportiva, con hasta 1000 usuarios simultáneos, para estar informado y recibir alertas en todo momento.    |  |  |
 | [HU04](HU04) | Monitorear salud                                  |    Como usuario de SportApp, deseo que el sistema de monitoreo de salud y objetivos deportivos esté disponible en todo momento y durante mis prácticas deportivas (100% del tiempo), permitiendo así un seguimiento preciso y en tiempo real de mi rendimiento, recuperación y salud en general.    |  |  |
-| [HU05](HU05) |                       |        |  |  |
+| [HU05](HU05) |  Importar datos de aplicaciones externas                     |  Como aplicación externa, cuando envió datos sobre los entrenamientos del usuario dado que el sistema opera normalmente quiero compartir los entrenamientos para que puedan ser usados por SportApp. Esto debe suceder sin que se comparta la información del usuario a aplicaciones externas.      |  |  |
 | [HU06](HU06) |    |        |  |  |
 | [HU07](HU07) |    |        |  |  |
 | [HU08](HU08) |    |        |  |  |
