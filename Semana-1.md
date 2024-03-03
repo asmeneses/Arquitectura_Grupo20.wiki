@@ -1,4 +1,4 @@
-# Historias de Usuario de Arquitectura
+# Historias de Usuario de Arquitectura (Disponibilidad)
 
 ## Historitas de usuario SportApp
 
