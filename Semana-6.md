@@ -13,6 +13,6 @@
 | [HU07](HU07) | Cambio de plan  | Como deportista, cuando cambio de tipo de plan: Dado que la plataforma funciona normalmente, Quiero poder utilizar únicamente las funcionalidades del plan seleccionado Para garantizar la legitimidad de los pagos de servicios Esto debe ocurrir el 100% de las veces. | Jhon Goyes |  |
 | [HU08](HU08) |  Actualizar información de pagos | Como deportista, cuando intento cambiar mi información de pagos: Dado que la plataforma funciona normalmente, Quiero ser la única persona autorizada para realizar estos cambios Para garantizar la integridad de mis datos Esto debe suceder el 100% de las veces. | Jhon Goyes |  |
 | [HU09](HU09) | Simular un entrenamiento con un bot  | Como un bot automatizado: Cuando intento simular un entrenamiento falso: Dado que la plataforma funciona normalmente, Quiero ser detectado Para garantizar la veracidad de la información sobre los entrenamientos Esto debe ocurrir el 100% de las veces. | Jhon Goyes |  |
-| [HU10](HU10) |   |  | Andersen Castañeda |  |
+| [HU10](HU10) | Actualizar información de deportista | **Como** médico **Cuando** actualizo la información de un deportista, **Dado que** estoy accediendo a la aplicación desde un dispositivo autorizado, **Quiero** que los datos se almacenen con cifrado de extremo a extremo, **Para** garantizar la cinfidencialidad y la integridad de los datos de salud. **Esto debe suceder** el 100% de las veces. | Andersen Castañeda |  |
 | [HU11](HU11) |   |  | Andersen Castañeda |  |
 | [HU12](HU12) |   |  | Andersen Castañeda |  |
