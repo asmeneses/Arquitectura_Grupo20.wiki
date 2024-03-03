@@ -4,9 +4,9 @@
 
 | Id   | Nombre                                            | Resumen | Detalla | Revisa |
 |------|---------------------------------------------------|---------|---------|--------|
-| [HU01](HU01) |   |  |  |  |
-| [HU02](HU02) |   |  |  |  |
-| [HU03](HU03) |   |  |  |  |
+| [HU01](HU01) | Inicio de sesión en la aplicación  | Como usuario, cuando inicio sesión en la aplicación, dado que el sistema opera normalmente, quiero que mis credenciales sean verificadas mediante mecanismos sólidos como contraseñas seguras y autenticación de dos factores para evitar suplantación de identidad, esto debe suceder el 100% de las veces. | Alex Meneses |  |
+| [HU02](HU02) | Editar datos personales  | Como usuario, cuando modifico mis datos personales, dado que el sistema opera normalmente, quiero que solo yo pueda realizar cambios para prevenir la alteración no autorizada de mi información, esto debe suceder el 100% de las veces. | Alex Meneses |  |
+| [HU03](HU03) | Ingresar y manejar datos médicos  | Como usuario, cuando ingreso información sensible como datos médicos, dado que el sistema opera normalmente, quiero que esta información solo sea tratada por las personas autorizadas y esté protegida mediante controles de acceso y cifrado para evitar su divulgación no autorizada, esto debe suceder el 100% de las veces. | Alex Meneses |  |
 | [HU04](HU04) |   |  |  |  |
 | [HU05](HU05) |   |  |  |  |
 | [HU06](HU06) |   |  |  |  |
