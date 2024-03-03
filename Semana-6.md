@@ -10,9 +10,9 @@
 | [HU04](HU04) |   |  |  |  |
 | [HU05](HU05) |   |  |  |  |
 | [HU06](HU06) |   |  |  |  |
-| [HU07](HU07) |   |  |  |  |
-| [HU08](HU08) |   |  |  |  |
-| [HU09](HU09) |   |  |  |  |
+| [HU07](HU07) |   |  | Jhon Goyes |  |
+| [HU08](HU08) |   |  | Jhon Goyes |  |
+| [HU09](HU09) |   |  | Jhon Goyes |  |
 | [HU10](HU10) |   |  | Andersen Castañeda |  |
 | [HU11](HU11) |   |  | Andersen Castañeda |  |
 | [HU12](HU12) |   |  | Andersen Castañeda |  |
