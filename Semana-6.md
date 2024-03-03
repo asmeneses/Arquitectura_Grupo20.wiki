@@ -13,6 +13,6 @@
 | [HU07](HU07) |   |  |  |  |
 | [HU08](HU08) |   |  |  |  |
 | [HU09](HU09) |   |  |  |  |
-| [HU10](HU10) |   |  |  |  |
-| [HU11](HU11) |   |  |  |  |
-| [HU12](HU12) |   |  |  |  |
+| [HU10](HU10) |   |  | Andersen Castañeda |  |
+| [HU11](HU11) |   |  | Andersen Castañeda |  |
+| [HU12](HU12) |   |  | Andersen Castañeda |  |
