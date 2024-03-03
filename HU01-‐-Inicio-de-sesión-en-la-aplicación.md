@@ -1,0 +1,1 @@
+**Como** usuario, **Cuando** inicio sesión en la aplicación, **Dado que** el sistema opera normalmente, **Quiero** que mis credenciales sean verificadas mediante mecanismos sólidos como contraseñas seguras y autenticación de dos factores para evitar suplantación de identidad. **Esto debe suceder** el 100% de las veces.
