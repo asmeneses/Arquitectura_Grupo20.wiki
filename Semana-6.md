@@ -1,6 +1,6 @@
-# Historias de Usuario de Arquitectura
+# Historias de Usuario de Arquitectura (Seguridad)
 
-## Historitas de usuario SportApp para el atributo de Seguridad
+## Historitas de usuario SportApp
 
 | Id   | Nombre                                            | Resumen | Detalla | Revisa |
 |------|---------------------------------------------------|---------|---------|--------|
